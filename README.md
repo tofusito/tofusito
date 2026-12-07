@@ -42,7 +42,7 @@ I build practical systems for my own life: self-hosted tools, AI agents, persona
   </tr>
   <tr>
     <td width="50%">
-      <h3><a href="https://github.com/tofusito/homebattle">Happy Home</a></h3>
+      <h3><a href="https://github.com/tofusito/happy-home">Happy Home</a></h3>
       <p>A friendly household coordination app with rotating chores, shared goals, offline support and live updates between devices.</p>
       <p>
         <img src="https://img.shields.io/badge/TanStack-111111?style=flat-square" alt="TanStack" />
