@@ -2,7 +2,8 @@
 
 # Manuel / tofusito
 
-I build practical systems for my own life: self-hosted tools, AI agents, personal finance software, and voice-first apps.
+I build practical systems for my own life: self-hosted tools, AI agents, personal finance software, and voice-first apps.<br />
+Now I also build AI automations for small businesses: less paperwork, fewer mistakes.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-me.tofusito.org-111111?style=for-the-badge)](https://me.tofusito.org)
 [![GitHub](https://img.shields.io/badge/GitHub-tofusito-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tofusito)
@@ -16,6 +17,28 @@ I build practical systems for my own life: self-hosted tools, AI agents, persona
   <img src="https://github-readme-stats.vercel.app/api?username=tofusito&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats" height="160" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tofusito&layout=compact&theme=transparent&hide_border=true" alt="Top languages" height="160" />
 </div>
+
+## Automation demos for small businesses
+
+Small, working demos you can try in the browser. Each one shows a real task a small business does by hand every week.
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/tofusito/spanish-invoice-checker">Spanish Invoice Checker</a></h3>
+      <p>Drop supplier invoices (PDF) and get an accountant-ready table, with VAT errors, totals that don't add up, invalid NIF/CIF and duplicates flagged. Runs in the browser; invoices are never uploaded.</p>
+      <p>
+        <a href="https://tofusito.github.io/spanish-invoice-checker/"><img src="https://img.shields.io/badge/Live_demo-111111?style=flat-square&logo=githubpages" alt="Live demo" /></a>
+        <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Claude-111111?style=flat-square&logo=anthropic" alt="Claude" />
+      </p>
+    </td>
+    <td width="50%">
+      <h3>More coming soon</h3>
+      <p>Next demos: inbox triage and customer replies, and turning orders or quotes into spreadsheets. Same idea: small tools that save hours every week.</p>
+    </td>
+  </tr>
+</table>
 
 ## Featured work
 
@@ -42,11 +65,11 @@ I build practical systems for my own life: self-hosted tools, AI agents, persona
   </tr>
   <tr>
     <td width="50%">
-      <h3><a href="https://github.com/tofusito/happy-home">Happy Home</a></h3>
-      <p>A friendly household coordination app with rotating chores, shared goals, offline support and live updates between devices.</p>
+      <h3><a href="https://github.com/tofusito/motillo-pwa">Motillo</a></h3>
+      <p>A self-hosted dashboard for an electric motorcycle's charging: live power, charging sessions, monthly costs and Spanish hourly (PVPC) energy prices.</p>
       <p>
-        <img src="https://img.shields.io/badge/TanStack-111111?style=flat-square" alt="TanStack" />
-        <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/SQLite-111111?style=flat-square&logo=sqlite" alt="SQLite" />
         <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker" alt="Docker" />
       </p>
     </td>
