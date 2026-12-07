@@ -13,11 +13,6 @@ Now I also build AI automations for small businesses: less paperwork, fewer mist
 
 <br />
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tofusito&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tofusito&layout=compact&theme=transparent&hide_border=true" alt="Top languages" height="160" />
-</div>
-
 ## Automation demos for small businesses
 
 Small, working demos you can try in the browser. Each one shows a real task a small business does by hand every week.
@@ -107,12 +102,18 @@ Small, working demos you can try in the browser. Each one shows a real task a sm
 
 ## Research
 
-<a href="https://github.com/tofusito/agents">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=tofusito&repo=agents&theme=transparent&hide_border=true" alt="agents repository card" />
-</a>
-<a href="https://github.com/tofusito/multi-agents">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=tofusito&repo=multi-agents&theme=transparent&hide_border=true" alt="multi-agents repository card" />
-</a>
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/tofusito/agents">Agents</a></h3>
+      <p>A collection of practical custom AI agents for personal workflows and experiments.</p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/tofusito/multi-agents">Multi-agents</a></h3>
+      <p>Research notes and working setups for cost-aware multi-agent development workflows.</p>
+    </td>
+  </tr>
+</table>
 
 I am exploring cost-aware multi-agent development workflows: model routing, hidden workers, permissions, and setups that are transparent enough to trust.
 
