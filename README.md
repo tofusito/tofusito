@@ -26,6 +26,19 @@ DevOps and infrastructure by day; AI bot teams and small-business automations in
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td>
+      <h3><a href="https://github.com/tofusito/pr-triage-bot">PR Triage Bot</a></h3>
+      <p>A GitHub App for dev teams: scores every pull request for risk from 0 to 100, asks the right code owners for review, leaves one clear summary and approves only the trivial ones (docs, safe dependency bumps with green CI). Dry-run by default, never merges.</p>
+    </td>
+  </tr>
+</table>
+
+## Work with me
+
+I help small businesses and dev teams automate repetitive work with AI bots and scripts: the setup, the rules they follow and a first bot that does a real job. Send me a DM on X: [@tofusito_](https://x.com/tofusito_).
+
 ## Skills
 
 <table>
