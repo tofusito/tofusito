@@ -24,34 +24,22 @@ DevOps and infrastructure by day; AI bot teams and small-business automations in
   </tr>
 </table>
 
-## Demos you can try
+## Demo you can try
 
-Small, working tools that run in the browser. Each one takes a task people do by hand every week.
+A small, working tool for a task people do by hand every week.
 
 <table>
   <tr>
-    <td width="50%">
+    <td>
       <h3><a href="https://github.com/tofusito/spanish-invoice-checker">Spanish Invoice Checker</a></h3>
       <p>Drop supplier invoices (PDF) and get an accountant-ready table, with VAT errors, totals that don't add up, invalid NIF/CIF and duplicates flagged. Runs in the browser; invoices are never uploaded.</p>
       <p>
         <a href="https://tofusito.github.io/spanish-invoice-checker/"><img src="https://img.shields.io/badge/Live_demo-111111?style=flat-square&logo=githubpages" alt="Live demo" /></a>
         <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Claude-111111?style=flat-square&logo=anthropic" alt="Claude" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/tofusito/yamlguard">YamlGuard</a></h3>
-      <p>Paste a docker-compose.yml or Kubernetes manifest and get a security score, clear fixes and a hardened file to download. Runs in the browser; nothing is uploaded.</p>
-      <p>
-        <a href="https://tofusito.github.io/yamlguard/"><img src="https://img.shields.io/badge/Live_demo-111111?style=flat-square&logo=githubpages" alt="Live demo" /></a>
-        <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker" alt="Docker" />
-        <img src="https://img.shields.io/badge/Kubernetes-111111?style=flat-square&logo=kubernetes" alt="Kubernetes" />
       </p>
     </td>
   </tr>
 </table>
-
-Next demos: inbox triage and customer replies, and turning orders or quotes into spreadsheets.
 
 ## Featured work
 
