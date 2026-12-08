@@ -1,17 +1,32 @@
 <div align="center">
 
-# Manuel / tofusito
+# Manu · tofusito
 
-I build practical systems for my own life: self-hosted tools, AI agents, personal finance software, and voice-first apps.<br />
-Now I also build AI automations for small businesses: less paperwork, fewer mistakes.
+Platform engineer. I build bots and automations that help people and teams get their ideas out the door.<br />
+DevOps and infrastructure by day; AI bot teams and small-business automations in public.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-me.tofusito.org-111111?style=for-the-badge)](https://me.tofusito.org)
-[![GitHub](https://img.shields.io/badge/GitHub-tofusito-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tofusito)
+[![X](https://img.shields.io/badge/X-@tofusito__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tofusito_)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-manueljgf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manueljgf/)
 
 </div>
 
 <br />
+
+## Now building
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>Bot Team Kit</h3>
+      <p>Role templates, shared rules and a browser configurator for running a small team of AI bots: a coordinator, a builder and a read-only reviewer, plus optional specialists. You get one Markdown file to hand to your first bot. Coming soon.</p>
+    </td>
+    <td width="50%">
+      <h3>PR triage bot</h3>
+      <p>Scores each pull request by risk, routes it to the right reviewers, posts a summary and only auto-approves trivial changes with green CI. A public sandbox where anyone can open a PR and watch it work. Coming soon.</p>
+    </td>
+  </tr>
+</table>
 
 ## Automation demos for small businesses
 
