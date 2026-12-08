@@ -17,13 +17,9 @@ DevOps and infrastructure by day; AI bot teams and small-business automations in
 
 <table>
   <tr>
-    <td width="50%">
+    <td>
       <h3><a href="https://github.com/tofusito/bot-team-kit">Bot Team Kit</a></h3>
       <p>Role templates, shared rules and a browser configurator for running a small team of AI bots: a coordinator, a builder and a read-only reviewer, plus optional specialists. You get one Markdown file to hand to your first bot. Works with OpenBot, Grok Bot and other platforms.</p>
-    </td>
-    <td width="50%">
-      <h3>PR triage bot</h3>
-      <p>Scores each pull request by risk, routes it to the right reviewers, posts a summary and only auto-approves trivial changes with green CI. A public sandbox where anyone can open a PR and watch it work. Coming soon.</p>
     </td>
   </tr>
 </table>
