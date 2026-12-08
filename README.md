@@ -13,30 +13,27 @@ DevOps and infrastructure by day; AI bot teams and small-business automations in
 
 <br />
 
-## Now building
+## Try it
 
 <table>
   <tr>
     <td>
       <h3><a href="https://github.com/tofusito/bot-team-kit">Bot Team Kit</a></h3>
-      <p>Role templates, shared rules and a browser configurator for running a small team of AI bots: a coordinator, a builder and a read-only reviewer, plus optional specialists. You get one Markdown file to hand to your first bot. Works with OpenBot, Grok Bot and other platforms.</p>
+      <p>Set up a small team of AI bots in a few minutes. Pick the roles you need (a coordinator, a builder, a read-only reviewer and optional specialists), set what each bot may never do, and the configurator gives you one Markdown file to hand to your first bot. Works with OpenBot, Grok Bot and other platforms.</p>
+      <p>
+        <a href="https://tofusito.github.io/bot-team-kit/"><img src="https://img.shields.io/badge/Open_the_configurator-111111?style=flat-square&logo=githubpages" alt="Open the configurator" /></a>
+      </p>
     </td>
   </tr>
 </table>
 
-## Demo you can try
-
-A small, working tool for a task people do by hand every week.
+## Skills
 
 <table>
   <tr>
     <td>
-      <h3><a href="https://github.com/tofusito/spanish-invoice-checker">Spanish Invoice Checker</a></h3>
-      <p>Drop supplier invoices (PDF) and get an accountant-ready table, with VAT errors, totals that don't add up, invalid NIF/CIF and duplicates flagged. Runs in the browser; invoices are never uploaded.</p>
-      <p>
-        <a href="https://tofusito.github.io/spanish-invoice-checker/"><img src="https://img.shields.io/badge/Live_demo-111111?style=flat-square&logo=githubpages" alt="Live demo" /></a>
-        <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript" alt="JavaScript" />
-      </p>
+      <h3><a href="https://github.com/tofusito/skills">Skills</a></h3>
+      <p>The agent skills I actually use, each one a <code>SKILL.md</code> you can drop into Claude Code or any agent that reads them: PR risk triage, dependency sweeps, safe Docker Compose changes, inbox and agenda digests and more. Scripts do the maths; the model only reads.</p>
     </td>
   </tr>
 </table>
