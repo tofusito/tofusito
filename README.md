@@ -24,9 +24,9 @@ DevOps and infrastructure by day; AI bot teams and small-business automations in
   </tr>
 </table>
 
-## Automation demos for small businesses
+## Demos you can try
 
-Small, working demos you can try in the browser. Each one shows a real task a small business does by hand every week.
+Small, working tools that run in the browser. Each one takes a task people do by hand every week.
 
 <table>
   <tr>
@@ -40,11 +40,18 @@ Small, working demos you can try in the browser. Each one shows a real task a sm
       </p>
     </td>
     <td width="50%">
-      <h3>More coming soon</h3>
-      <p>Next demos: inbox triage and customer replies, and turning orders or quotes into spreadsheets. Same idea: small tools that save hours every week.</p>
+      <h3><a href="https://github.com/tofusito/yamlguard">YamlGuard</a></h3>
+      <p>Paste a docker-compose.yml or Kubernetes manifest and get a security score, clear fixes and a hardened file to download. Runs in the browser; nothing is uploaded.</p>
+      <p>
+        <a href="https://tofusito.github.io/yamlguard/"><img src="https://img.shields.io/badge/Live_demo-111111?style=flat-square&logo=githubpages" alt="Live demo" /></a>
+        <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker" alt="Docker" />
+        <img src="https://img.shields.io/badge/Kubernetes-111111?style=flat-square&logo=kubernetes" alt="Kubernetes" />
+      </p>
     </td>
   </tr>
 </table>
+
+Next demos: inbox triage and customer replies, and turning orders or quotes into spreadsheets.
 
 ## Featured work
 
