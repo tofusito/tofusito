@@ -5,7 +5,6 @@
 Platform engineer. I build bots and automations that help people and teams get their ideas out the door.<br />
 DevOps and infrastructure by day; AI bot teams and small-business automations in public.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-me.tofusito.org-111111?style=for-the-badge)](https://me.tofusito.org)
 [![X](https://img.shields.io/badge/X-@tofusito__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tofusito_)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-manueljgf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manueljgf/)
 
