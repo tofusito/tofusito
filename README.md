@@ -77,7 +77,7 @@ DM me on X: [@tofusito_](https://x.com/tofusito_).
       <p>
         <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python" alt="Python" />
         <img src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Local--first-111111?style=flat-square&logo=fastapi" alt="Local-first" />
+        <img src="https://img.shields.io/badge/Local--first-111111?style=flat-square&logo=docker" alt="Local-first" />
       </p>
     </td>
   </tr>
