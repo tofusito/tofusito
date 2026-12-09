@@ -3,7 +3,7 @@
 # Manu · tofusito
 
 Platform engineer. I build bots and automations that help people and teams get their ideas out the door.<br />
-DevOps and infrastructure by day; AI bot teams and small-business automations in public.
+DevOps and infrastructure; AI bot teams and small-business automations in public.
 
 [![X](https://img.shields.io/badge/X-@tofusito__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tofusito_)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-manueljgf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manueljgf/)
@@ -11,6 +11,18 @@ DevOps and infrastructure by day; AI bot teams and small-business automations in
 </div>
 
 <br />
+
+## Work with me
+
+I'm a DevOps engineer who uses AI every day to build, automate and operate. I help small businesses and freelancers run their day-to-day with AI bots, with a person always approving what matters:
+
+- **Email:** the bot sorts your inbox and drafts replies; you review and send.
+- **Documents:** quotes, supplier invoices and delivery notes get summarised and filed; anything unclear is flagged for you.
+- **Customer follow-up:** the bot tracks who is waiting on you and drafts the reminder; you decide what goes out.
+
+How to start: try the free [Bot Team Kit](https://tofusito.github.io/bot-team-kit/) and the public demos, like [Google review replies](https://tofusito.github.io/review-replies/), then book a 1-hour guided session to set up your first bot together, or have me build a setup around your tools.
+
+DM me on X: [@tofusito_](https://x.com/tofusito_).
 
 ## Try it
 
@@ -34,10 +46,6 @@ DevOps and infrastructure by day; AI bot teams and small-business automations in
     </td>
   </tr>
 </table>
-
-## Work with me
-
-I help small businesses and dev teams automate repetitive work with AI bots and scripts: the setup, the rules they follow and a first bot that does a real job. Send me a DM on X: [@tofusito_](https://x.com/tofusito_).
 
 ## Skills
 
@@ -69,7 +77,7 @@ I help small businesses and dev teams automate repetitive work with AI bots and 
       <p>
         <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python" alt="Python" />
         <img src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Local--first-111111?style=flat-square" alt="Local-first" />
+        <img src="https://img.shields.io/badge/Local--first-111111?style=flat-square&logo=fastapi" alt="Local-first" />
       </p>
     </td>
   </tr>
@@ -99,8 +107,8 @@ I help small businesses and dev teams automate repetitive work with AI bots and 
       <p>A self-hosted family voice translator for Mandarin Chinese and Spanish, with local speech services and a mobile-first interface.</p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Whisper-111111?style=flat-square" alt="Whisper" />
-        <img src="https://img.shields.io/badge/PWA-111111?style=flat-square" alt="PWA" />
+        <img src="https://img.shields.io/badge/Whisper-111111?style=flat-square&logo=whisper" alt="Whisper" />
+        <img src="https://img.shields.io/badge/PWA-111111?style=flat-square&logo=pwa" alt="PWA" />
       </p>
     </td>
     <td width="50%">
