@@ -63,52 +63,11 @@ DM me on X: [@tofusito_](https://x.com/tofusito_).
 <table>
   <tr>
     <td width="50%">
-      <h3><a href="https://github.com/tofusito/nutri-diary">Nutri Diary</a></h3>
-      <p>A privacy-first nutrition diary for two people: barcode lookup, personal food history, macro goals and a mobile PWA.</p>
+      <h3><a href="https://github.com/tofusito/review-replies">Review Replies</a></h3>
+      <p>A static, browser-only demo that drafts Google review replies for small businesses (ES/EN, no backend, no AI).</p>
       <p>
-        <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react" alt="React" />
-        <img src="https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Self--hosted-111111?style=flat-square&logo=docker" alt="Self-hosted" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/tofusito/haier-control">Haier Control</a></h3>
-      <p>A local-first, mobile dashboard for controlling Haier hOn air conditioners, with timers, audit history and a tested driver boundary.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python" alt="Python" />
-        <img src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Local--first-111111?style=flat-square&logo=docker" alt="Local-first" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/tofusito/motillo-pwa">Motillo</a></h3>
-      <p>A self-hosted dashboard for an electric motorcycle's charging: live power, charging sessions, monthly costs and Spanish hourly (PVPC) energy prices.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/SQLite-111111?style=flat-square&logo=sqlite" alt="SQLite" />
-        <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker" alt="Docker" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/tofusito/kakei">Kakei</a></h3>
-      <p>A self-hosted personal finance tracker with a minimal, privacy-first interface for understanding everyday spending.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react" alt="React" />
-        <img src="https://img.shields.io/badge/Self--hosted-111111?style=flat-square&logo=docker" alt="Self-hosted" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/tofusito/ming">Ming Translator</a></h3>
-      <p>A self-hosted family voice translator for Mandarin Chinese and Spanish, with local speech services and a mobile-first interface.</p>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Whisper-111111?style=flat-square&logo=whisper" alt="Whisper" />
-        <img src="https://img.shields.io/badge/PWA-111111?style=flat-square&logo=pwa" alt="PWA" />
+        <a href="https://tofusito.github.io/review-replies/"><img src="https://img.shields.io/badge/Try_the_demo-111111?style=flat-square&logo=githubpages" alt="Try the demo" /></a>
+        <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript" alt="JavaScript" />
       </p>
     </td>
     <td width="50%">
@@ -118,6 +77,26 @@ DM me on X: [@tofusito_](https://x.com/tofusito_).
         <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker" alt="Docker" />
         <img src="https://img.shields.io/badge/Cloudflare-111111?style=flat-square&logo=cloudflare" alt="Cloudflare" />
         <img src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux" alt="Linux" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/tofusito/haier-control">Haier Control</a></h3>
+      <p>A local-first, mobile dashboard for controlling Haier hOn air conditioners, with timers, audit history and a tested driver boundary.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Local--first-111111?style=flat-square&logo=docker" alt="Local-first" />
+      </p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/tofusito/motillo-pwa">Motillo</a></h3>
+      <p>A self-hosted dashboard for an electric motorcycle's charging: live power, charging sessions, monthly costs and Spanish hourly (PVPC) energy prices.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/SQLite-111111?style=flat-square&logo=sqlite" alt="SQLite" />
+        <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker" alt="Docker" />
       </p>
     </td>
   </tr>
@@ -144,18 +123,4 @@ I am exploring cost-aware multi-agent development workflows: model routing, hidd
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,python,fastapi,docker,linux,swift,github" alt="Toolkit icons" />
-</p>
-
-## Older public experiments
-
-[Hera](https://github.com/tofusito/hera), [Pika](https://github.com/tofusito/pika), and [Xun](https://github.com/tofusito/xun) are older public experiments. I keep them visible as snapshots of ideas, prototypes, and product directions I explored.
-
-## Support
-
-If something here saves you time, helps your homelab, or gives you a useful agent idea:
-
-<p>
-  <a href="https://www.buymeacoffee.com/tofusito">
-    <img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" width="200" />
-  </a>
 </p>
