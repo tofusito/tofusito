@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 180"><rect width="920" height="180" fill="#fbfaf6"/><text x="54" y="111" font-family="Arial,sans-serif" font-weight="700" font-size="66" letter-spacing="-4" fill="#201f26">tofusito<tspan fill="#6347da">.</tspan></text><path d="M470 90H792" stroke="#6347da" stroke-dasharray="3 7"/><svg x="420" y="36" width="108" height="108" class="bot" aria-hidden="true" viewBox="0 0 100 100"><path fill="#47BF9C" d="M6 44C6 -8 94 -8 94 44V56C94 108 6 108 6 56Z"/><g class="pupil" fill="white"><rect x="37" y="41" width="9" height="18" rx="4.5"/><rect x="60" y="41" width="9" height="18" rx="4.5"/></g></svg><svg x="577" y="36" width="108" height="108" class="bot" aria-hidden="true" viewBox="0 0 100 100"><path fill="#FF8069" d="M4 68C4 40 29 6 50 6S96 42 96 68Q96 95 50 95T4 68"/><g class="pupil" fill="white"><rect x="34" y="41" width="9" height="18" rx="4.5"/><rect x="57" y="41" width="9" height="18" rx="4.5"/></g></svg><svg x="734" y="36" width="108" height="108" class="bot" aria-hidden="true" viewBox="0 0 100 100"><path fill="#7257EE" d="M5 38Q5 6 37 6H63Q95 6 95 38V62Q95 94 63 94H37Q5 94 5 62Z"/><g class="pupil" fill="white"><rect x="31" y="41" width="9" height="18" rx="4.5"/><rect x="54" y="41" width="9" height="18" rx="4.5"/></g></svg></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 180"><rect width="920" height="180" fill="#fbfaf6"/><text x="54" y="111" font-family="Arial,sans-serif" font-weight="700" font-size="66" letter-spacing="-4" fill="#201f26">tofusito<tspan fill="#6347da">.</tspan></text>
+<g transform="translate(762 90)" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-112 0H112M0-77V77M-95 49 95-49M-95-49 95 49" stroke="#cbc6db" stroke-dasharray="3 6"/>
+<g stroke="#292633" stroke-width="2.8">
+<path d="M-56-25 0-54 56-25V25L0 54-56 25Z" fill="#fffdf5"/>
+<path d="M0 4 56-25V25L0 54Z" fill="#c6baff"/>
+<path d="M-56-25 0 4V54L-56 25Z" fill="#eee9dc"/>
+</g>
+<path d="M-23-26l9-5m5 11 6-3" stroke="#6347da" stroke-width="4"/>
+</g></svg>
