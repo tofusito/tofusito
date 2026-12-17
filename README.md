@@ -15,14 +15,6 @@ A static, browser-only demo that drafts Google review replies for small business
 [Try the demo](https://tofusito.github.io/review-replies/)
 JavaScript
 
-### [Homelab](https://github.com/tofusito/homelab)
-
-A practical Docker reference for media, automation, networking and self-hosted services.
-
-Docker
-Cloudflare
-Linux
-
 ### [Haier Control](https://github.com/tofusito/haier-control)
 
 A local-first, mobile dashboard for controlling Haier hOn air conditioners, with timers, audit history and a tested driver boundary.
