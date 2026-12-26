@@ -1,78 +1,31 @@
-![tofusito. Minimal tofu cube](./day.svg)
+# Hi, I'm Manu
 
-# Manu · Platform engineer
+I'm a platform engineer. I automate deployments and run a homelab. Lately I've been building tools to practise Mandarin and keep track of what I spend.
 
-I build cloud platforms, automate deployments and run a homelab. I also build AI tools that help small teams handle everyday work.
+[Portfolio](https://me.tofusito.dev/) · [Work with me](https://work.tofusito.dev/)
 
-[Portfolio](https://me.tofusito.dev/) · [Work with me](https://work.tofusito.dev/) · [X](https://x.com/tofusito_) · [LinkedIn](https://www.linkedin.com/in/manueljgf/)
+## What I'm building
 
-## Featured work
+### [HSK 1](https://github.com/tofusito/hsk) · Mandarin for Spanish speakers
 
-### [Review Replies](https://github.com/tofusito/review-replies)
+I'm learning too. I built HSK 1 for the few minutes I have on my phone each day. I listen to a question, put a sentence together and check what I missed in Spanish. It works offline.
 
-A static, browser-only demo that drafts Google review replies for small businesses (ES/EN, no backend, no AI).
+[Watch a practice session](https://github.com/tofusito/hsk/raw/refs/heads/main/docs/demo.mp4)
 
-[Try the demo](https://tofusito.github.io/review-replies/)
-JavaScript
+### [Penny](https://github.com/tofusito/penny) · Personal expenses, in beta
 
-### [Haier Control](https://github.com/tofusito/haier-control)
+My wallet, bank and email can all tell me about the same dinner. Penny counts it once. When a friend pays me back, their share comes off the bill. I review anything Penny isn't sure about.
 
-A local-first, mobile dashboard for controlling Haier hOn air conditioners, with timers, audit history and a tested driver boundary.
+Penny runs on your own server and never needs your bank login. [Browse beta releases](https://github.com/tofusito/penny/releases)
 
-Python
-FastAPI
-Local-first
+## More self-hosted projects
 
-### [Motillo](https://github.com/tofusito/motillo-pwa)
+- [Sesión](https://github.com/tofusito/sesion) shows which movies and series take up the most space and lets me inspect the files behind each title.
+- [Subs](https://github.com/tofusito/subs) puts renewal dates on a calendar and shows what each subscription has cost me so far.
+- [Motillo](https://github.com/tofusito/motillo-pwa) tracks what it costs to charge my electric motorcycle.
 
-A self-hosted dashboard for an electric motorcycle's charging: live power, charging sessions, monthly costs and Spanish hourly (PVPC) energy prices.
+## Automation for small teams
 
-TypeScript
-SQLite
-Docker
+I build tools that draft replies and flag decisions for a person to review. Try the [review reply demo](https://tofusito.github.io/review-replies/) or use [Bot Team Kit](https://tofusito.github.io/bot-team-kit/) to define what each assistant can do.
 
-## Try it
-
-### [Bot Team Kit](https://github.com/tofusito/bot-team-kit)
-
-Set up a small team of AI bots in a few minutes. Pick the roles you need (a coordinator, a builder, a read-only reviewer and optional specialists), set what each bot may never do, and the configurator gives you one Markdown file to hand to your first bot. Works with OpenBot, Grok Bot and other platforms.
-
-[Open the configurator](https://tofusito.github.io/bot-team-kit/)
-
-### [PR Triage Bot](https://github.com/tofusito/pr-triage-bot)
-
-A GitHub App for dev teams: scores every pull request for risk from 0 to 100, asks the right code owners for review, leaves one clear summary and approves only the trivial ones (docs, safe dependency bumps with green CI). Dry-run by default, never merges.
-
-## Skills
-
-### [Skills](https://github.com/tofusito/skills)
-
-The agent skills I actually use, each one a <code>SKILL.md</code> you can drop into Claude Code or any agent that reads them: PR risk triage, dependency sweeps, safe Docker Compose changes, inbox and agenda digests and more. Scripts do the maths; the model only reads.
-
-## Research
-
-### [Agents](https://github.com/tofusito/agents)
-
-A collection of practical custom AI agents for personal workflows and experiments.
-
-### [Multi-agents](https://github.com/tofusito/multi-agents)
-
-Research notes and working setups for cost-aware multi-agent development workflows.
-
-I am exploring cost-aware multi-agent development workflows: model routing, hidden workers, permissions, and setups that are transparent enough to trust.
-
-## Toolkit
-
-TypeScript · React · Next.js · Python · FastAPI · Docker · Linux · Swift · GitHub
-
-## Work with me
-
-I help small businesses automate routine tasks while keeping people in charge of approvals.
-
-- **Email:** the bot sorts your inbox and drafts replies; you review and send.
-- **Documents:** quotes, supplier invoices and delivery notes get summarised and filed; anything unclear is flagged for you.
-- **Customer follow-up:** the bot tracks who is waiting on you and drafts the reminder; you decide what goes out.
-
-How to start: try the free [Bot Team Kit](https://tofusito.github.io/bot-team-kit/) and the public demos, like [Google review replies](https://tofusito.github.io/review-replies/), then book a 1-hour guided session to set up your first bot together, or have me build a setup around your tools.
-
-DM me on X: [@tofusito_](https://x.com/tofusito_).
+[My agent skills](https://github.com/tofusito/skills) · [PR Triage Bot](https://github.com/tofusito/pr-triage-bot)
